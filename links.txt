@@ -1,0 +1,7 @@
+# Paste individual URLs below, one per line.
+# Lines starting with # are ignored.
+
+# www.thislinewillbeignored.com
+www.example.com
+
+# Add more links as needed...
